@@ -1,11 +1,3 @@
-<p align="center">
-  <img src="banner.jpg" width="100%" alt="Профиль therealacaii"/>
-</p>
-
-<p align="center">
-  <img src="avatar.png" width="140" height="140" style="border-radius: 50%;" alt="therealacaii"/>
-</p>
-
 <h1 align="center">therealacaii</h1>
 
 <p align="center">
@@ -37,11 +29,10 @@
 | Проект | Описание | Стек |
 |--------|----------|------|
 | [codeberth](https://github.com/therealacaii/codeberth) | Документация и экосистема Codeberth | TypeScript, Next.js |
-| [tehetalon-site](https://github.com/therealacaii/tehetalon-site) | Сайт продукта Tehetalon | HTML, CSS, JS |
 | [ledtorg-shop](https://github.com/therealacaii/ledtorg-shop) | Интернет-магазин светотехники | PHP, MySQL |
 | [LtvLauncher](https://github.com/therealacaii/LtvLauncher) | Лаунчер приложений | Swift, Kotlin |
-| [elgaz-production](https://github.com/therealacaii/elgaz-production) | Производственный сервис | Go, Python |
 | [opencode](https://github.com/therealacaii/opencode) | Инструменты для работы с кодом | TypeScript |
+| [Flow](https://github.com/therealacaii/Flow) | Проект Flow | — |
 
 ---
 
