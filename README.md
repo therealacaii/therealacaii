@@ -24,14 +24,12 @@
 
 ---
 
-## 🚀 Пinned проекты
+## 🚀 Pinned проекты
 
 | Проект | Описание | Стек |
 |--------|----------|------|
 | [codeberth](https://github.com/therealacaii/codeberth) | Документация и экосистема Codeberth | TypeScript, Next.js |
-| [ledtorg-shop](https://github.com/therealacaii/ledtorg-shop) | Интернет-магазин светотехники | PHP, MySQL |
 | [LtvLauncher](https://github.com/therealacaii/LtvLauncher) | Лаунчер приложений | Swift, Kotlin |
-| [opencode](https://github.com/therealacaii/opencode) | Инструменты для работы с кодом | TypeScript |
 | [Flow](https://github.com/therealacaii/Flow) | Проект Flow | Swift |
 
 ---
