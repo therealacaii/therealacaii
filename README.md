@@ -1,7 +1,6 @@
 <h1 align="center">therealacaii</h1>
 
 ---
-
 ## 🛠 Стек технологий
 
 <p align="center">
