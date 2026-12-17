@@ -24,16 +24,6 @@
 
 ---
 
-## 🚀 Pinned проекты
-
-| Проект | Описание | Стек |
-|--------|----------|------|
-| [codeberth](https://github.com/therealacaii/codeberth) | Документация и экосистема Codeberth | TypeScript, Next.js |
-| [LtvLauncher](https://github.com/therealacaii/LtvLauncher) | Лаунчер приложений | Swift, Kotlin |
-| [Flow](https://github.com/therealacaii/Flow) | Проект Flow | Swift |
-
----
-
 ## 📫 Контакты
 
 <p align="center">
