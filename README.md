@@ -1,10 +1,5 @@
 <h1 align="center">therealacaii</h1>
 
-<p align="center">
-  <b>Разработчик и создатель цифровых продуктов.</b><br/>
-  Vibe 'em all
-</p>
-
 ---
 
 ## 🛠 Стек технологий
